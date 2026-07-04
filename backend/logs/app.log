@@ -1,0 +1,208 @@
+2026-07-04 18:57:24,444 [INFO] interview_api: Started new session 5 with difficulty Medium
+2026-07-04 18:57:24,677 [ERROR] interview_api: Failed to generate question from Gemini model: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.
+2026-07-04 19:00:09,697 [INFO] interview_api: Started new session 6 with difficulty Easy
+2026-07-04 19:00:14,171 [INFO] interview_api: Generated question 1 for session 6
+2026-07-04 19:05:37,419 [INFO] interview_api: Evaluated answer for question 1. Score: 5
+2026-07-04 19:05:42,545 [INFO] interview_api: Generated question 2 for session 6
+2026-07-04 19:08:47,350 [INFO] interview_api: Evaluated answer for question 2. Score: 9
+2026-07-04 19:08:52,579 [INFO] interview_api: Generated question 3 for session 6
+2026-07-04 19:10:42,000 [INFO] interview_api: Evaluated answer for question 3. Score: 6
+2026-07-04 19:10:47,105 [INFO] interview_api: Generated question 4 for session 6
+2026-07-04 19:13:56,440 [INFO] interview_api: Evaluated answer for question 4. Score: 5
+2026-07-04 19:14:01,218 [INFO] interview_api: Generated question 5 for session 6
+2026-07-04 19:16:17,205 [INFO] interview_api: Evaluated answer for question 5. Score: 4
+2026-07-04 19:16:22,848 [INFO] interview_api: Generated question 6 for session 6
+2026-07-04 19:18:03,664 [INFO] interview_api: Evaluated answer for question 6. Score: 7
+2026-07-04 19:18:08,991 [INFO] interview_api: Generated question 7 for session 6
+2026-07-04 19:22:33,869 [INFO] interview_api: Evaluated answer for question 7. Score: 6
+2026-07-04 19:22:38,785 [INFO] interview_api: Generated question 8 for session 6
+2026-07-04 19:25:36,133 [INFO] interview_api: Evaluated answer for question 8. Score: 4
+2026-07-04 19:25:41,875 [INFO] interview_api: Generated question 9 for session 6
+2026-07-04 19:29:08,894 [INFO] interview_api: Evaluated answer for question 9. Score: 8
+2026-07-04 19:29:14,019 [INFO] interview_api: Generated question 10 for session 6
+2026-07-04 19:31:21,062 [INFO] interview_api: Evaluated answer for question 10. Score: 6
+2026-07-04 19:31:21,072 [INFO] interview_api: Session 6 completed (reached 10 questions limit)
+2026-07-04 19:38:36,497 [INFO] interview_api: Started new session 7 with difficulty Easy
+2026-07-04 19:38:37,220 [ERROR] interview_api: Failed to generate question from Gemini model: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 23.34561208s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 23
+}
+]
+2026-07-04 19:40:08,374 [INFO] interview_api: Started new session 8 with difficulty Easy
+2026-07-04 19:40:14,318 [INFO] interview_api: Generated question 11 for session 8
+2026-07-04 19:40:40,807 [INFO] interview_api: Evaluated answer for question 11. Score: 10
+2026-07-04 19:40:46,551 [INFO] interview_api: Generated question 12 for session 8
+2026-07-04 19:41:10,967 [INFO] interview_api: Evaluated answer for question 12. Score: 9
+2026-07-04 19:41:15,934 [INFO] interview_api: Generated question 13 for session 8
+2026-07-04 19:41:42,725 [INFO] interview_api: Evaluated answer for question 13. Score: 7
+2026-07-04 19:41:52,092 [INFO] interview_api: Generated question 14 for session 8
+2026-07-04 19:42:23,762 [INFO] interview_api: Evaluated answer for question 14. Score: 9
+2026-07-04 19:42:30,305 [INFO] interview_api: Generated question 15 for session 8
+2026-07-04 19:42:51,579 [INFO] interview_api: Evaluated answer for question 15. Score: 10
+2026-07-04 19:42:59,573 [INFO] interview_api: Generated question 16 for session 8
+2026-07-04 19:43:31,873 [INFO] interview_api: Evaluated answer for question 16. Score: 9
+2026-07-04 19:43:39,616 [INFO] interview_api: Generated question 17 for session 8
+2026-07-04 19:44:08,185 [INFO] interview_api: Evaluated answer for question 17. Score: 10
+2026-07-04 19:44:15,347 [INFO] interview_api: Generated question 18 for session 8
+2026-07-04 19:44:38,911 [INFO] interview_api: Evaluated answer for question 18. Score: 9
+2026-07-04 19:44:47,181 [INFO] interview_api: Generated question 19 for session 8
+2026-07-04 19:45:07,142 [INFO] interview_api: Evaluated answer for question 19. Score: 10
+2026-07-04 19:45:12,297 [INFO] interview_api: Generated question 20 for session 8
+2026-07-04 19:45:35,341 [INFO] interview_api: Evaluated answer for question 20. Score: 10
+2026-07-04 19:45:35,346 [INFO] interview_api: Session 8 completed (reached 10 questions limit)
+2026-07-04 19:45:39,848 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 20.718443581s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 20
+}
+]
+2026-07-04 19:45:53,491 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 7.071399053s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 7
+}
+]
+2026-07-04 19:45:54,720 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 5.839569597s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 5
+}
+]
+2026-07-04 19:56:12,897 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 47.658962447s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 47
+}
+]
+2026-07-04 19:56:14,248 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 46.304877682s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 46
+}
+]
+2026-07-04 19:56:15,301 [ERROR] interview_api: Failed to analyze topics for session 8: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 45.252491485s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 45
+}
+]
